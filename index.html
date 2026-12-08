@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ToyHub — Find Your Next Favorite Toy!</title>
+
+  <!-- Google Fonts: Poppins & Nunito -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Stylesheet Utama -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-icon">🧸</span>
+        <span>Toy<span class="highlight">Hub</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi Utama">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="shop.html" class="nav-link">Shop</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="cart.html" class="cart-btn" aria-label="Buka Keranjang Belanja">
+          <span>🛒</span>
+          <span class="cart-label">Cart</span>
+          <span class="cart-badge">0</span>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-tagline">✨ Find Your Next Favorite Toy!</span>
+          <h1 class="hero-title">
+            Discover Toys, Create <span>Happy Memories!</span>
+          </h1>
+          <p class="hero-desc">
+            Temukan mainan impor bekas pilihan dari Jepang, Eropa, hingga Amerika
+            dengan kondisi terkurasi, higienis, dan harga bersahabat untuk kolektor
+            maupun pecinta mainan.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="shop.html" class="btn btn-primary">Explore Collection &rarr;</a>
+            <a href="#categories" class="btn btn-outline">Lihat Kategori</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>500+</strong>
+              <span>Mainan Terkurasi</span>
+            </div>
+            <div class="stat-item">
+              <strong>100%</strong>
+              <span>Original Impor</span>
+            </div>
+            <div class="stat-item">
+              <strong>4.9/5</strong>
+              <span>Rating Kolektor</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card-stack">
+            <div class="hero-mini-card sky">
+              <span class="hero-mini-emoji">🤖</span>
+              <div>
+                <h4>Action Figures</h4>
+                <p>Japan &amp; US Original</p>
+              </div>
+            </div>
+            <div class="hero-mini-card yellow">
+              <span class="hero-mini-emoji">🏎️</span>
+              <div>
+                <h4>Diecast &amp; Cars</h4>
+                <p>Edisi Kolektor</p>
+              </div>
+            </div>
+            <div class="hero-mini-card coral">
+              <span class="hero-mini-emoji">🧸</span>
+              <div>
+                <h4>Plush Toys</h4>
+                <p>Sudah Steam-Clean</p>
+              </div>
+            </div>
+            <div class="hero-mini-card cream">
+              <span class="hero-mini-emoji">🧱</span>
+              <div>
+                <h4>Building Blocks</h4>
+                <p>Cek Kelengkapan Parts</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROMO BANNER ================= -->
+    <section class="container">
+      <div class="promo-banner">
+        <div>
+          <span class="promo-badge">🔥 WEEKEND PRELOVED DROP</span>
+          <h2>Koleksi Impor Jepang Baru Tiba Minggu Ini!</h2>
+          <p>
+            Stok terbatas per item karena setiap mainan preloved bersifat unik.
+            Amankan incaranmu sebelum diambil kolektor lain.
+          </p>
+        </div>
+        <a href="shop.html" class="btn btn-secondary">Belanja Sekarang</a>
+      </div>
+    </section>
+
+    <!-- ================= PRODUCT CATEGORIES ================= -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-eyebrow">Kategori Populer</span>
+          <h2 class="section-title">Jelajahi Berdasarkan Kategori</h2>
+          <p class="section-subtitle">
+            Pilih kategori favoritmu untuk langsung menemukan koleksi mainan impor
+            bekas yang sesuai selera.
+          </p>
+        </div>
+
+        <div class="categories-grid" id="categoriesGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= FEATURED PRODUCTS ================= -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Pilihan Editor</span>
+            <h2 class="section-title">Featured Products</h2>
+          </div>
+          <a href="shop.html" class="link-view-all">Lihat Semua Produk &rarr;</a>
+        </div>
+
+        <div class="products-grid" id="featuredGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= NEW ARRIVALS ================= -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Baru Masuk</span>
+            <h2 class="section-title">New Arrivals</h2>
+          </div>
+          <a href="shop.html" class="link-view-all">Cek Katalog Lengkap &rarr;</a>
+        </div>
+
+        <div class="products-grid" id="newArrivalsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= WHY CHOOSE TOYHUB ================= -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-eyebrow">Keunggulan Kami</span>
+          <h2 class="section-title">Why Choose ToyHub?</h2>
+          <p class="section-subtitle">
+            Belanja mainan preloved tanpa rasa khawatir lewat standar kurasi dan
+            transparansi kondisi barang yang ketat.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon" style="background-color: #E0F2FE;">🔍</div>
+            <h3>Grading Kondisi Jujur</h3>
+            <p>
+              Setiap produk diberi label kondisi jelas (Like New, Excellent, Good,
+              Fair) agar ekspektasi sesuai realita.
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon" style="background-color: #FEF9C3;">🧼</div>
+            <h3>Bersih &amp; Higienis</h3>
+            <p>
+              Seluruh mainan dan boneka melalui tahap pembersihan dan sanitasi
+              sebelum dikemas dan dikirim.
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon" style="background-color: #FFEDD5;">🌏</div>
+            <h3>100% Impor Original</h3>
+            <p>
+              Kurasi langsung dari brand terpercaya Jepang, Amerika, dan Eropa—bukan
+              produk tiruan.
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon" style="background-color: #DCFCE7;">♻️</div>
+            <h3>Hemat &amp; Berkelanjutan</h3>
+            <p>
+              Dapatkan mainan berkualitas dengan harga jauh lebih terjangkau sambil
+              mendukung gaya hidup ramah lingkungan.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CUSTOMER TESTIMONIALS ================= -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-eyebrow">Kata Mereka</span>
+          <h2 class="section-title">Customer Testimonials</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div>
+              <div class="stars">★★★★★</div>
+              <p class="testimonial-text">
+                "Baru pertama beli diecast preloved online dan ternyata kondisi
+                Excellent-nya mulus banget! Packing aman pakai bubble wrap tebal."
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">RA</div>
+              <div class="author-info">
+                <h4>Raka Aditya</h4>
+                <span>Kolektor Diecast, Bandung</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="stars">★★★★★</div>
+              <p class="testimonial-text">
+                "Jellycat yang aku beli wangi dan bulunya masih super lembut seperti
+                baru. Label kondisi di ToyHub benar-benar membantu banget."
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background:#FFEDD5; color:#C2410C;">NP</div>
+              <div class="author-info">
+                <h4>Nadia Putri</h4>
+                <span>Mahasiswa, Yogyakarta</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="stars">★★★★★</div>
+              <p class="testimonial-text">
+                "Dapat Gundam RX-78-2 impor Jepang di bawah harga pasaran dan sendinya
+                masih kenceng. Bakal sering cek New Arrivals di sini!"
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background:#FEF9C3; color:#A16207;">DF</div>
+              <div class="author-info">
+                <h4>Dimas Fajar</h4>
+                <span>Hobi Action Figure, Surabaya</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo">
+            <span class="brand-icon">🧸</span>
+            <span>Toy<span class="highlight">Hub</span></span>
+          </a>
+          <p class="footer-tagline">"Find Your Next Favorite Toy!"</p>
+          <p>
+            Toko online mainan impor bekas terkurasi untuk anak muda, mahasiswa,
+            dan kolektor di seluruh Indonesia.
+          </p>
+        </div>
+
+        <div>
+          <h4>Navigasi</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop Catalog</a></li>
+            <li><a href="cart.html">Shopping Cart</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Kategori</h4>
+          <ul class="footer-links">
+            <li><a href="shop.html?category=Action%20Figures">Action Figures</a></li>
+            <li><a href="shop.html?category=Plush%20Toys">Plush Toys</a></li>
+            <li><a href="shop.html?category=Diecast%20%26%20Cars">Diecast &amp; Cars</a></li>
+            <li><a href="shop.html?category=Building%20Blocks">Building Blocks</a></li>
+            <li><a href="shop.html?category=Collectible%20Toys">Collectible Toys</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Kontak</h4>
+          <ul class="footer-links">
+            <li>Email: hello@toyhub.id</li>
+            <li>WhatsApp: +62 812-3456-7890</li>
+            <li>Jam Operasional: 09.00 – 20.00 WIB</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 ToyHub. All rights reserved.</span>
+        <span>Dibuat dengan HTML, CSS &amp; Vanilla JavaScript.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script dimuat berurutan: Data -> Cart -> Main -->
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
